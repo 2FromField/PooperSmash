@@ -16,7 +16,7 @@ poopersmash/
 ├── 📁 assets
 ├── 📁 data
 │   ├── 📁 annotations
-│   │   └── 📄 labels.csv         # Labels des images
+│   │   └── 📄 labels.csv               # Labels des images
 │   ├── 📁 processed
 │   │   ├── 📁 test
 │   │   │   ├── 📁 not_pooping
@@ -29,15 +29,15 @@ poopersmash/
 │   │       └── 📁 pooping
 │   └── 📁 raw
 │       ├── 📁 heic
-│       └── 📁 jpg                # Photos originales
+│       └── 📁 jpg                      # Photos originales
 │           ├── 🖼️ img_1.jpg
 │           ├── 🖼️ img_10.jpg
 │           ├── 🖼️ ...
 ├── 📁 notebooks
-│   └── 📄 exploration.ipynb      # Tests rapides / visualisation
+│   └── 📄 exploration.ipynb            # Tests rapides / visualisation
 ├── 📁 scripts
-│   ├── 📄 prepare_data.sh        # Script bash pour setup data
-│   └── 📄 run_train.sh           # Script bash pour lancer l'entraînement
+│   ├── 📄 prepare_data.sh              # Script bash pour setup data
+│   └── 📄 run_train.sh                 # Script bash pour lancer l'entraînement
 ├── 📁 src
 │   ├── 📁 configs
 │   │   └── ⚙️ config_classif.yaml      # Hyperparamètres & chemins
@@ -243,3 +243,8 @@ data/mes_images_test/img_01.jpg: pooping (confiance = 0.88)
 data/mes_images_test/img_02.jpg: not_pooping (confiance = 0.97)
 ...
 ```
+
+## 📬 Contact
+
+[![GitHub](https://img.shields.io/badge/2FromField-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/2FromField)
+[![Linkedin](https://img.shields.io/badge/LinkedIn:_BRUNO_Joey-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/joey-bruno-076390223)
